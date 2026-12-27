@@ -48,8 +48,10 @@ Edita el archivo `src/main/resources/application.properties` con tus credenciale
 ```properties
 spring.datasource.url=jdbc:postgresql://localhost:5432/Emergency_db
 spring.datasource.username=tu_usuario
-spring.datasource.password=tu_contraseña
+spring.datasource.password=${SPRING_DATASOURCE_PASSWORD}
 ```
+
+Define la variable antes de ejecutar: `export SPRING_DATASOURCE_PASSWORD='<tu_contraseña>'` (PowerShell: `$env:SPRING_DATASOURCE_PASSWORD='<tu_contraseña>'`).
 
 ### 3. Configuración del Puerto
 
